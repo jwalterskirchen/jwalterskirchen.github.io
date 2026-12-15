@@ -10,7 +10,7 @@ papers:
   "HN2ETEIAAAAJ:M3ejUd6NZC8C":
     title: "Reproducibility and robustness of economics and political science research"
     year: "2026"
-    citations: 143
+    citations: 155
 
   "HN2ETEIAAAAJ:W7OEmFMy1HYC":
     title: "Text as data for crisis-early warning: A comparative assessment of NLP methods for conflict prediction"
@@ -20,7 +20,7 @@ papers:
   "HN2ETEIAAAAJ:Y0pCki6q_DkC":
     title: "The 2023/24 VIEWS Prediction challenge: Predicting the number of fatalities in armed conflict, with uncertainty"
     year: "2025"
-    citations: 24
+    citations: 27
 
   "HN2ETEIAAAAJ:YsMSGLbcyi4C":
     title: 'Computational and Robustness Reproducibility of "UN Peacekeeping and Democratization in Conflict-Affected Countries"'
