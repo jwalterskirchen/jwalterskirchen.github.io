@@ -31,6 +31,10 @@ Single-authored. In this paper, I apply stance detection to UN General Assembly 
 <br>
 With the Institute for Replication (I4R). As part of a large scale project (274 reproductions/replications and more than 20,000 robustness checks), we assess the robustness of different identification methods and fields. Access the Working Paper [here](https://www.econstor.eu/bitstream/10419/345384/1/I4R-DP364.pdf).
 
+**Generative AI in diplomacy: Evidence from the United Nations**
+<br>
+With Magnus Lundgren. In this paper, we investigate the adaptation of generative AI in diplomacy. Access the Working Paper [here](https://arxiv.org/abs/2612.38665).
+
 **The Impact of Sanctions Imposition Coordination: A Time-Varying Measure of EU and US Sanctions Coordination in the Cases of Russia, Iran, and North Korea**
 <br>
 Single-authored. In this paper, I try to measure sanctions coordination between the US and the EU using NLP techniques.
